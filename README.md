@@ -1,4 +1,4 @@
-# TechMarket-S.p.A.-Sales-and-Store-Performance-Dashboard
+# TechMarket-S.p.A.-Sales-and-Store-Performance-Dashboard(Power BI)
 TechMarket S.p.A. Sales Analysis – An interactive Power BI report built using Power Query to analyze sales, product performance, and store revenue. Includes net sales with returns, monthly trends, city and product insights, and key business metrics for data-driven decisions.
 <p><strong>TechMarket S.p.A.</strong> is a retail chain that sells electronics, with stores all over the country. In this project, I <strong>used Power BI</strong> to create an interactive report that showed sales, product performance, promotion results, and store performance.</p>
 
